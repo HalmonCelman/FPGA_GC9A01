@@ -1,0 +1,3 @@
+[submodule "RTL/FPGA_SPI"]
+	path = RTL/FPGA_SPI
+	url = git@github.com:HalmonCelman/FPGA_SPI.git
